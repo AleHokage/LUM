@@ -1,0 +1,5 @@
+---
+description:Implementa trackMinutesSaved(userId, minutes) en apps/lum-app/src/metrics/northStar.ts y getWeeklyMinutesSaved(userId). Backend: POST /metrics/usage persiste en SQLite. Pantalla Analytics (mock) muestra acumulado semanal. Kill Switch en README: <20 users $99 MXN Sprint 3 → pivot.
+globs:
+alwaysApply: true
+---

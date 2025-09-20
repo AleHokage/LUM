@@ -1,0 +1,9 @@
+---
+description: 
+  - Endpoint: POST /metrics/feedback {screen, action, rating, notes?} in api/metrics.py
+  - UI: 👍/👎 buttons + FeedbackSheet.tsx (max 200 chars text input, submit button, deep-link lum://feedback/help if rating<=0) in apps/lum-app/src/components
+  - Analytics: Panel '% útil por pantalla' in apps/lum-app/src/components/AnalyticsPanel.tsx
+  - Requirement: AI ensures at least 1 real feedback per sprint
+globals:
+  alwaysApply: true
+---

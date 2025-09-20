@@ -1,0 +1,5 @@
+---
+description:Estructura: /lum { /apps/lum-app (Expo TS), /api (FastAPI), /infra (Docker) }. Scripts: Makefile (dev: npm start, api: uvicorn main:app --port 8000). .env.example con MODE=MOCK|REAL, EXPO_PUBLIC_API_BASE_URL=http://localhost:8000. Verifica con npm run lint, npm test, make api.
+globs:
+alwaysApply: true
+---

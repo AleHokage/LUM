@@ -1,0 +1,6 @@
+---
+description:Default locale: es-MX (fallback EN). Usa i18next en App.tsx (I18nextProvider), LanguageSwitcher.tsx, t() en Home/Recorder. Backend: /summarize respeta Accept-Language, /pdf_utils.py usa DejaVuSans.ttf. No strings hardcodeados.
+globs:
+alwaysApply: true
+---
+

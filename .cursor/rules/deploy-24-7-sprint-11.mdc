@@ -1,0 +1,5 @@
+---
+description:Docker: api/Dockerfile, /infra/docker-compose.yml (FastAPI + SQLite vol). Deploy en Railway/Render/Fly con env vars. Healthcheck cada 5min, logs rotados. Verifica con curl https://tu-api/health → 200, uptime 24h.
+globs:
+alwaysApply: true
+---
